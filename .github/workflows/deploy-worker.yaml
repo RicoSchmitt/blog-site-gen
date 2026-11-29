@@ -1,0 +1,39 @@
+name: deploy-worker
+
+# Builds the Hugo site and deploys it to the Cloudflare Worker defined in
+# wrangler.toml. Needs repository secrets CLOUDFLARE_API_TOKEN (Workers Scripts
+# edit + Workers Routes edit on ricoschmitt.com) and CLOUDFLARE_ACCOUNT_ID.
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-worker
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+      - uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: '0.170.1'
+          extended: true
+      - name: Build
+        run: rm -rf public && hugo --minify --gc && test -s public/index.html
+      - name: Deploy
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: deploy
