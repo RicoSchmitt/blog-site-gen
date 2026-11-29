@@ -1,3 +1,15 @@
+# [1.3.0](https://github.com/RicoSchmitt/blog-site-gen/compare/v1.2.6...v1.3.0) (2026-11-29)
+
+
+### Bug Fixes
+
+* worker parity fixes (fresh build on deploy, 404 page, robots.txt, untrack stale public/) ([8c6003b](https://github.com/RicoSchmitt/blog-site-gen/commit/8c6003b32cce76b0e0263a7773fa2d0968c2ca9f))
+
+
+### Features
+
+* serve the site from a Cloudflare Worker instead of k3s ([1d93fff](https://github.com/RicoSchmitt/blog-site-gen/commit/1d93fff057bb5ea363f5b31391dc409e9132bd22))
+
 ## [1.2.6](https://github.com/RicoSchmitt/blog-site-gen/compare/v1.2.5...v1.2.6) (2026-11-29)
 
 
