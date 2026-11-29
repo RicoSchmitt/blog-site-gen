@@ -1,5 +1,5 @@
 # Cloudflare Worker (static assets only) serving blog.ricoschmitt.com.
-# Build: hugo --minify --gc   ->  ./public      Deploy: npx wrangler deploy
+# Deploy: npx wrangler deploy  (runs the [build] step: fresh "hugo --minify --gc" into ./public)
 # The route takes over blog.ricoschmitt.com from the old k3s/tunnel setup while the proxied DNS
 # record stays in place. Rollback: delete the route in Cloudflare (or comment it
 # out and redeploy); traffic then goes back to the tunnel.
@@ -7,6 +7,9 @@ name = "blog-ricoschmitt"
 compatibility_date = "2026-11-01"
 workers_dev = false
 preview_urls = false
+
+[build]
+command = "rm -rf public && hugo --minify --gc"
 
 [assets]
 directory = "./public"
