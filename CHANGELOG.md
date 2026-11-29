@@ -1,3 +1,10 @@
+## [1.2.6](https://github.com/RicoSchmitt/blog-site-gen/compare/v1.2.5...v1.2.6) (2026-11-29)
+
+
+### Bug Fixes
+
+* update imprint to current name and address (Rico Fabry, Jagowstraße 27) ([812553a](https://github.com/RicoSchmitt/blog-site-gen/commit/812553aabc8a3f646f33567fea119637f7e3a321))
+
 ## [1.2.5](https://github.com/RicoSchmitt/blog-site-gen/compare/v1.2.4...v1.2.5) (2026-01-06)
 
 
