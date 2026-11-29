@@ -1,6 +1,6 @@
 baseURL = 'https://blog.ricoschmitt.com'
 languageCode = 'en-us'
-title = """Rico Schmitt's Blog"""
+title = """Rico Fabry's Blog"""
 theme = 'typo'
 
 # [taxonomies]

@@ -3,9 +3,9 @@ title: "Legal Notice / Impressum"
 ---
 
 **Responsible / Operator:**  
-Rico Schmitt  
-Lehndorffstrasse 24  
-10318 Berlin  
+Rico Fabry  
+Jagowstraße 27  
+10555 Berlin  
 Germany
 
 **Contact:**  
@@ -17,9 +17,9 @@ No Tracking.
 
 ### German
 **Verantwortlich / Betreiber:**  
-Rico Schmitt  
-Lehndorffstrasse 24  
-10318 Berlin  
+Rico Fabry  
+Jagowstraße 27  
+10555 Berlin  
 Deutschland
 
 **Kontakt:**  
